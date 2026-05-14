@@ -1,0 +1,65 @@
+# USGC Reticle — dark photomask scheme, green foreground, fluorescent CMYK accents
+
+theme[main_bg]="#000000"
+theme[main_fg]="#00a645"
+theme[title]="#00ff00"
+theme[hi_fg]="#0000ff"
+theme[selected_bg]="#ffffff"
+theme[selected_fg]="#0000ff"
+theme[inactive_fg]="#4a4a4a"
+theme[graph_text]="#00ff00"
+theme[meter_bg]="#333333"
+theme[proc_misc]="#00a645"
+
+# Box outlines
+theme[cpu_box]="#00a645"
+theme[mem_box]="#00ff00"
+theme[net_box]="#660000"
+theme[proc_box]="#006666"
+
+theme[div_line]="#333333"
+
+# Temperature graph (green -> yellow -> red)
+theme[temp_start]="#00a645"
+theme[temp_mid]="#ffbf00"
+theme[temp_end]="#ff0000"
+
+# CPU graph (green -> cyan)
+theme[cpu_start]="#00a645"
+theme[cpu_mid]="#006666"
+theme[cpu_end]="#00ffff"
+
+# Memory free
+theme[free_start]="#00a645"
+theme[free_mid]="#00ff00"
+theme[free_end]="#ffff00"
+
+# Memory cached
+theme[cached_start]="#006666"
+theme[cached_mid]="#00a645"
+theme[cached_end]="#00ff00"
+
+# Memory available
+theme[available_start]="#ffbf00"
+theme[available_mid]="#ff6600"
+theme[available_end]="#ff0000"
+
+# Memory used
+theme[used_start]="#00a645"
+theme[used_mid]="#ffbf00"
+theme[used_end]="#ff0000"
+
+# Download graph
+theme[download_start]="#0000ff"
+theme[download_mid]="#660066"
+theme[download_end]="#ff00ff"
+
+# Upload graph
+theme[upload_start]="#00a645"
+theme[upload_mid]="#00ff00"
+theme[upload_end]="#ffff00"
+
+# Process box gradient
+theme[process_start]="#00a645"
+theme[process_mid]="#00ff00"
+theme[process_end]="#ffff00"
